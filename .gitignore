@@ -1,0 +1,16 @@
+# dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# secrets and private files
+.env
+.env.*
+!.env.example
+.forbidden-words
+.private/
+
+# noise
+*.log
+.DS_Store
+Thumbs.db
