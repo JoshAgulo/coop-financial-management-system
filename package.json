@@ -7,7 +7,10 @@
   "engines": {
     "node": ">=26.0.0"
   },
-  "workspaces": ["apps/*", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
   "scripts": {
     "prepare": "git config core.hooksPath .githooks",
     "db:up": "docker compose --env-file apps/api/.env up -d --wait",
