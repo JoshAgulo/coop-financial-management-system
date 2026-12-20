@@ -1,0 +1,4 @@
+#!/bin/sh
+node scripts/checkStaged.ts || exit 1
+npm run lint --silent || exit 1
+npm run format:check --silent || exit 1
